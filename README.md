@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Danny
 
-<!--
-**dcasas267/dcasas267** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Software Developer **C/C++**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Programming Languages
+
+| Language | Level |
+|----------|-------|
+| **C** | ⭐⭐⭐⭐⭐ Expert |
+| **C++** | ⭐⭐⭐⭐⭐ Expert |
+| **Java** | ⭐⭐⭐ Basic – Intermediate |
+| **JavaScript** | ⭐⭐⭐ Basic – Intermediate |
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js" alt="Languages" />
+</p>
+
+## 🧩 Frameworks
+
+- **Qt**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=qt" alt="Frameworks" />
+</p>
+
+## 🛠️ Tools & Platforms
+
+- **Git**
+- **Docker**
+- **Qt Creator**
+- **Windows**
+- **Linux** (Ubuntu)
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,qt,windows,linux,ubuntu" alt="Tools" />
+</p>
+
+## 🌎 Spoken Languages
+
+| Language | Level |
+|----------|-------|
+| **Spanish** | Native |
+| **English** | Basic – Intermediate |
+| **Portuguese** | Basic |
